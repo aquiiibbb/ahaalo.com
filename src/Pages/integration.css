@@ -1,0 +1,30 @@
+.ig-grid { display: grid; gap: 24px; margin: 0 auto; }
+.ig-grid-4 { grid-template-columns: repeat(4, 1fr); }
+.ig-grid-2 { grid-template-columns: repeat(2, 1fr); max-width: 760px; }
+.ig-card {
+  padding: 32px 28px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid var(--gray-200);
+  border-radius: 18px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.ig-card:hover { border-color: var(--orange-500); box-shadow: var(--shadow); }
+.ig-logo {
+  height: 84px;
+  display: grid; place-items: center;
+  margin-bottom: 20px;
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--gray-800);
+  background: var(--gray-25);
+  border: 1px solid var(--gray-100);
+  border-radius: var(--radius);
+}
+.ig-logo .brand-logo { height: 38px; width: auto; max-width: 86%; }
+.ig-label { display: inline-block; margin-bottom: 10px; font-size: 0.8rem; font-weight: 600; color: var(--orange-700); background: var(--orange-50); padding: 4px 10px; border-radius: 999px; }
+.ig-card p { font-size: 0.93rem; color: var(--gray-500); }
+@media (max-width: 1020px) { .ig-grid-4 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .ig-grid-4, .ig-grid-2 { grid-template-columns: 1fr; } }
+.integration-page .cta-band, .services-page .cta-band, .support-page .cta-band { padding-top: 96px; }
